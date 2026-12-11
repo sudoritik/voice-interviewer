@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Minimal dark base. Component styling lives in Tailwind utility classes. */
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #fafafa;
+}
