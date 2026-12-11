@@ -1,0 +1,4 @@
+{
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm --filter @voice-interviewer/shared build && pnpm --filter @voice-interviewer/web build"
+}
